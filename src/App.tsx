@@ -3,7 +3,7 @@ import { useDisclosure } from 'boodoo/react';
 
 export default function App() {
   const [dark, setDark] = useState(false);
-  const { isOpen, toggle } = useDisclosure(false);
+  const { isOpen, toggle } = useDisclosure();
 
   const handleThemeToggle = () => {
     const next = !dark;
