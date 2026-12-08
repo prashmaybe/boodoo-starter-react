@@ -21,3 +21,9 @@ npm run dev
 ## Deployment
 
 Run `npm run build` and deploy the `dist/` folder to Vercel, Netlify, or Cloudflare Pages.
+
+## Links
+
+- **Website**: https://boodooframework.com/
+- **GitHub**: https://github.com/prashmaybe/boodoo
+- **npm**: https://www.npmjs.com/package/boodoo
