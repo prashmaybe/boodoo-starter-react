@@ -43,7 +43,7 @@ export default function App() {
 
         <section className="row g-4">
           <div className="col-md-4">
-            <div className="card h-100">
+            <div className="card">
               <div className="card-body">
                 <h2 className="h5 card-title">Zero Runtime Deps</h2>
                 <p className="card-text text-muted">Pure CSS &amp; lightweight React adapters.</p>
@@ -51,7 +51,7 @@ export default function App() {
             </div>
           </div>
           <div className="col-md-4">
-            <div className="card h-100">
+            <div className="card">
               <div className="card-body">
                 <h2 className="h5 card-title">Design Tokens</h2>
                 <p className="card-text text-muted">Consistent spacing, colors, and typography.</p>
@@ -59,7 +59,7 @@ export default function App() {
             </div>
           </div>
           <div className="col-md-4">
-            <div className="card h-100">
+            <div className="card">
               <div className="card-body">
                 <h2 className="h5 card-title">TypeScript Ready</h2>
                 <p className="card-text text-muted">Full type definitions out of the box.</p>
