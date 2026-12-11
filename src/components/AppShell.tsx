@@ -94,7 +94,7 @@ export function AppShell({ currentPath, onNavigate, dark, onToggleTheme, childre
 
   return (
     <div className="d-flex min-vh-100 bg-body">
-      <aside className={`sidebar border-end p-3 d-none d-lg-flex flex-column ${collapsed ? 'sidebar--collapsed' : ''}`}>
+      <aside className={`sidebar border-end px-0.5 py-1 d-none d-lg-flex flex-column ${collapsed ? 'sidebar--collapsed' : ''}`}>
         <div className="d-flex align-items-center justify-content-between mb-4">
           <a
             href="/"
@@ -144,7 +144,7 @@ export function AppShell({ currentPath, onNavigate, dark, onToggleTheme, childre
       </aside>
 
       <div className="flex-grow-1 d-flex flex-column min-w-0">
-        <header className="navbar border-bottom px-4 py-2 d-flex align-items-center justify-content-between">
+        <header className="navbar border-bottom px-2 py-0.5 d-flex align-items-center justify-content-between">
           <div className="d-flex align-items-center gap-2">
             <button
               type="button"
@@ -267,7 +267,7 @@ export function AppShell({ currentPath, onNavigate, dark, onToggleTheme, childre
           </nav>
         )}
 
-        <main className="p-4 flex-grow-1 w-100">
+        <main className="p-2 flex-grow-1 w-100">
           <div className="container-fluid d-flex flex-column gap-4">{children}</div>
         </main>
       </div>
