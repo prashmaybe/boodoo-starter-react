@@ -8,7 +8,7 @@ export function DashboardPage(props: NavProps) {
     <AppShell {...props}>
       <div className="d-flex flex-wrap align-items-center justify-content-between gap-3">
         <div>
-          <h1 className="fw-bold mb-1">Dashboard</h1>
+          <h1 className="fw-bold">Dashboard</h1>
           <p className="text-body-secondary small mb-0">Welcome back — here is an overview of your workspace.</p>
         </div>
         <div className="d-flex align-items-center gap-1">
@@ -79,7 +79,7 @@ export function DashboardPage(props: NavProps) {
       <div className="row g-4">
         <div className="col-lg-6">
           <div className="card p-2">
-            <div className="d-flex justify-content-between align-items-center mb-1">
+            <div className="d-flex justify-content-between align-items-center">
               <h2 className="fw-semibold mb-0">Workspace Quotas</h2>
               <a
                 href="/app/billing"
@@ -119,7 +119,7 @@ export function DashboardPage(props: NavProps) {
 
         <div className="col-lg-6">
           <div className="card p-2 h-100">
-            <div className="d-flex justify-content-between align-items-center mb-1">
+            <div className="d-flex justify-content-between align-items-center">
               <h2 className="fw-semibold mb-0">Production API Key</h2>
               <a
                 href="/app/settings-security"
@@ -170,7 +170,7 @@ export function DashboardPage(props: NavProps) {
       <div className="row g-4">
         <div className="col-lg-7">
           <div className="card p-2">
-            <div className="d-flex justify-content-between align-items-center mb-1">
+            <div className="d-flex justify-content-between align-items-center">
               <h2 className="fw-semibold mb-0">Recent Projects</h2>
               <a
                 href="/app/projects"
@@ -239,7 +239,7 @@ export function DashboardPage(props: NavProps) {
 
         <div className="col-lg-5">
           <div className="card p-2">
-            <div className="d-flex justify-content-between align-items-center mb-1">
+            <div className="d-flex justify-content-between align-items-center">
               <h2 className="fw-semibold mb-0">Recent Activity</h2>
               <a
                 href="/app/audit-log"
@@ -386,7 +386,7 @@ export function BillingPage(props: NavProps) {
     <AppShell {...props}>
       <h1 className="fw-bold mb-0">Billing &amp; Subscription</h1>
       <div className="card p-2">
-        <h2 className="fw-bold mb-1">Pro Plan</h2>
+        <h2 className="fw-bold">Pro Plan</h2>
         <p className="text-body-secondary mb-0">$49/month • Renews Jan 01, 2027</p>
       </div>
     </AppShell>

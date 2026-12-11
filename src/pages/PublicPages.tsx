@@ -67,7 +67,7 @@ export function HomePage(props: Pick<NavProps, 'onNavigate' | 'dark' | 'onToggle
       <PublicHeader {...props} />
       <main className="container py-5 flex-grow-1 text-center">
         <span className="badge bg-primary mb-3">SaaS Starter Kit</span>
-        <h1 className="display-4 fw-bold mb-3">Ship your SaaS faster with BooDoo</h1>
+        <h1 className="display-4 fw-bold mb-2">Ship your SaaS faster with BooDoo</h1>
         <p className="lead text-body-secondary mx-auto mb-4 saas-max-w-md">
           Full-featured authentication, billing, team management, and analytics dashboard built with BooDoo Framework.
         </p>
@@ -149,8 +149,8 @@ export function ChangelogPage(props: Pick<NavProps, 'onNavigate' | 'dark' | 'onT
       <PublicHeader {...props} />
       <main className="container py-5 saas-max-w-lg flex-grow-1">
         <h1 className="display-6 fw-bold mb-4">Changelog</h1>
-        <div className="card p-2 mb-3">
-          <div className="d-flex gap-2 mb-2">
+        <div className="card p-2 mb-2">
+          <div className="d-flex gap-1 mb-1">
             <span className="badge bg-primary">v1.4.2</span>
             <span className="text-body-secondary small">Dec 11, 2026</span>
           </div>
@@ -168,7 +168,7 @@ export function LoginPage(props: Pick<NavProps, 'onNavigate' | 'dark' | 'onToggl
       <PublicHeader {...props} />
       <main className="container py-5 d-flex justify-content-center align-items-center flex-grow-1">
         <div className="card p-2 w-100 saas-max-w-sm">
-          <h1 className="fw-bold mb-3">Sign in to your account</h1>
+          <h1 className="fw-bold mb-2">Sign in to your account</h1>
           <form
             className="d-flex flex-column gap-1"
             onSubmit={(e) => {
@@ -208,7 +208,7 @@ export function SignupPage(props: Pick<NavProps, 'onNavigate' | 'dark' | 'onTogg
       <PublicHeader {...props} />
       <main className="container py-5 d-flex justify-content-center align-items-center flex-grow-1">
         <div className="card p-2 w-100 saas-max-w-sm">
-          <h1 className="fw-bold mb-3">Create your account</h1>
+          <h1 className="fw-bold mb-2">Create your account</h1>
           <form
             className="d-flex flex-column gap-1"
             onSubmit={(e) => {
@@ -244,7 +244,7 @@ export function ForgotPasswordPage(props: Pick<NavProps, 'onNavigate' | 'dark' |
       <PublicHeader {...props} />
       <main className="container py-5 d-flex justify-content-center align-items-center flex-grow-1">
         <div className="card p-2 w-100 saas-max-w-sm">
-          <h1 className="fw-bold mb-3">Reset your password</h1>
+          <h1 className="fw-bold mb-2">Reset your password</h1>
           <form
             className="d-flex flex-column gap-1"
             onSubmit={(e) => {
@@ -272,7 +272,7 @@ export function VerifyOtpPage(props: Pick<NavProps, 'onNavigate' | 'dark' | 'onT
       <PublicHeader {...props} />
       <main className="container py-5 d-flex justify-content-center align-items-center flex-grow-1">
         <div className="card p-2 w-100 saas-max-w-sm">
-          <h1 className="fw-bold mb-3">Two-factor verification</h1>
+          <h1 className="fw-bold mb-2">Two-factor verification</h1>
           <form
             className="d-flex flex-column gap-1"
             onSubmit={(e) => {
@@ -300,7 +300,7 @@ export function OnboardingPage(props: Pick<NavProps, 'onNavigate' | 'dark' | 'on
       <PublicHeader {...props} />
       <main className="container py-5 d-flex justify-content-center align-items-center flex-grow-1">
         <div className="card p-2 w-100 saas-max-w-sm">
-          <h1 className="fw-bold mb-3">Workspace Setup</h1>
+          <h1 className="fw-bold mb-2">Workspace Setup</h1>
           <form
             className="d-flex flex-column gap-1"
             onSubmit={(e) => {
@@ -331,7 +331,7 @@ export function NotFoundPage(props: Pick<NavProps, 'onNavigate' | 'dark' | 'onTo
     <div className="min-vh-100 d-flex flex-column bg-body">
       <PublicHeader {...props} />
       <main className="container py-5 text-center flex-grow-1">
-        <h1 className="display-4 fw-bold mb-3">404</h1>
+        <h1 className="display-4 fw-bold mb-2">404</h1>
         <p className="text-body-secondary mb-4">The page you are looking for could not be found.</p>
         <a
           href="/"

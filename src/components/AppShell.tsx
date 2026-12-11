@@ -179,7 +179,7 @@ export function AppShell({ currentPath, onNavigate, dark, onToggleTheme, childre
           <div className="d-flex align-items-center gap-1">
             <button
               type="button"
-              className="btn btn-outline-secondary btn-sm d-inline-flex align-items-center gap-1"
+              className="btn btn-outline-secondary btn-sm d-inline-flex align-items-center gap-0.5"
               title={`Switch to ${dark ? 'Light Mode' : 'Dark Mode'}`}
               aria-pressed={dark}
               onClick={onToggleTheme}
