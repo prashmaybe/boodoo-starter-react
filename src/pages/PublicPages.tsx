@@ -14,7 +14,7 @@ function PublicHeader({ onNavigate, dark, onToggleTheme }: Pick<NavProps, 'onNav
       >
         <span>BooDoo SaaS</span>
       </a>
-      <nav className="d-flex align-items-center gap-3" aria-label="Primary navigation">
+      <nav className="d-flex align-items-center gap-1" aria-label="Primary navigation">
         <a
           href="/pricing"
           className="text-decoration-none small"
@@ -108,9 +108,9 @@ export function PricingPage(props: Pick<NavProps, 'onNavigate' | 'dark' | 'onTog
         <h1 className="display-6 fw-bold text-center mb-4">Simple, transparent pricing</h1>
         <div className="row g-4">
           <div className="col-md-4">
-            <div className="card p-4 h-100">
-              <h2 className="h5 fw-bold">Starter</h2>
-              <p className="h3 fw-bold my-2">$0<span className="fs-6 fw-normal text-body-secondary">/mo</span></p>
+            <div className="card p-2 h-100">
+              <h2 className="fw-bold">Starter</h2>
+              <p className="fw-bold my-2">$0<span className="fs-6 fw-normal text-body-secondary">/mo</span></p>
               <p className="text-body-secondary small">For side projects and prototypes.</p>
               <a href="/signup" className="btn btn-outline-primary mt-auto" title="Start Free" onClick={(e) => { e.preventDefault(); props.onNavigate('/signup'); }}>
                 <span>Start Free</span>
@@ -118,9 +118,9 @@ export function PricingPage(props: Pick<NavProps, 'onNavigate' | 'dark' | 'onTog
             </div>
           </div>
           <div className="col-md-4">
-            <div className="card p-4 h-100 border-primary">
-              <h2 className="h5 fw-bold">Pro</h2>
-              <p className="h3 fw-bold my-2">$49<span className="fs-6 fw-normal text-body-secondary">/mo</span></p>
+            <div className="card p-2 h-100 border-primary">
+              <h2 className="fw-bold">Pro</h2>
+              <p className="fw-bold my-2">$49<span className="fs-6 fw-normal text-body-secondary">/mo</span></p>
               <p className="text-body-secondary small">For growing teams and production apps.</p>
               <a href="/signup" className="btn btn-primary mt-auto" title="Choose Pro" onClick={(e) => { e.preventDefault(); props.onNavigate('/signup'); }}>
                 <span>Choose Pro</span>
@@ -128,9 +128,9 @@ export function PricingPage(props: Pick<NavProps, 'onNavigate' | 'dark' | 'onTog
             </div>
           </div>
           <div className="col-md-4">
-            <div className="card p-4 h-100">
-              <h2 className="h5 fw-bold">Enterprise</h2>
-              <p className="h3 fw-bold my-2">Custom</p>
+            <div className="card p-2 h-100">
+              <h2 className="fw-bold">Enterprise</h2>
+              <p className="fw-bold my-2">Custom</p>
               <p className="text-body-secondary small">Dedicated support and custom SLAs.</p>
               <a href="/signup" className="btn btn-outline-secondary mt-auto" title="Contact Sales" onClick={(e) => { e.preventDefault(); props.onNavigate('/signup'); }}>
                 <span>Contact Sales</span>
@@ -149,12 +149,12 @@ export function ChangelogPage(props: Pick<NavProps, 'onNavigate' | 'dark' | 'onT
       <PublicHeader {...props} />
       <main className="container py-5 saas-max-w-lg flex-grow-1">
         <h1 className="display-6 fw-bold mb-4">Changelog</h1>
-        <div className="card p-4 mb-3">
+        <div className="card p-2 mb-3">
           <div className="d-flex gap-2 mb-2">
             <span className="badge bg-primary">v1.4.2</span>
             <span className="text-body-secondary small">Dec 11, 2026</span>
           </div>
-          <h2 className="h5 fw-semibold">SaaS Components &amp; Starter Kits</h2>
+          <h2 className="fw-semibold">SaaS Components &amp; Starter Kits</h2>
           <p className="text-body-secondary mb-0">Added PricingCard, UsageMeter, ApiKeyField, NotificationCenter, and AvatarGroup.</p>
         </div>
       </main>
@@ -167,10 +167,10 @@ export function LoginPage(props: Pick<NavProps, 'onNavigate' | 'dark' | 'onToggl
     <div className="min-vh-100 d-flex flex-column bg-body">
       <PublicHeader {...props} />
       <main className="container py-5 d-flex justify-content-center align-items-center flex-grow-1">
-        <div className="card p-4 w-100 saas-max-w-sm">
-          <h1 className="h4 fw-bold mb-3">Sign in to your account</h1>
+        <div className="card p-2 w-100 saas-max-w-sm">
+          <h1 className="fw-bold mb-3">Sign in to your account</h1>
           <form
-            className="d-flex flex-column gap-3"
+            className="d-flex flex-column gap-1"
             onSubmit={(e) => {
               e.preventDefault();
               props.onNavigate('/app');
@@ -207,10 +207,10 @@ export function SignupPage(props: Pick<NavProps, 'onNavigate' | 'dark' | 'onTogg
     <div className="min-vh-100 d-flex flex-column bg-body">
       <PublicHeader {...props} />
       <main className="container py-5 d-flex justify-content-center align-items-center flex-grow-1">
-        <div className="card p-4 w-100 saas-max-w-sm">
-          <h1 className="h4 fw-bold mb-3">Create your account</h1>
+        <div className="card p-2 w-100 saas-max-w-sm">
+          <h1 className="fw-bold mb-3">Create your account</h1>
           <form
-            className="d-flex flex-column gap-3"
+            className="d-flex flex-column gap-1"
             onSubmit={(e) => {
               e.preventDefault();
               props.onNavigate('/onboarding');
@@ -243,10 +243,10 @@ export function ForgotPasswordPage(props: Pick<NavProps, 'onNavigate' | 'dark' |
     <div className="min-vh-100 d-flex flex-column bg-body">
       <PublicHeader {...props} />
       <main className="container py-5 d-flex justify-content-center align-items-center flex-grow-1">
-        <div className="card p-4 w-100 saas-max-w-sm">
-          <h1 className="h4 fw-bold mb-3">Reset your password</h1>
+        <div className="card p-2 w-100 saas-max-w-sm">
+          <h1 className="fw-bold mb-3">Reset your password</h1>
           <form
-            className="d-flex flex-column gap-3"
+            className="d-flex flex-column gap-1"
             onSubmit={(e) => {
               e.preventDefault();
               props.onNavigate('/login');
@@ -271,10 +271,10 @@ export function VerifyOtpPage(props: Pick<NavProps, 'onNavigate' | 'dark' | 'onT
     <div className="min-vh-100 d-flex flex-column bg-body">
       <PublicHeader {...props} />
       <main className="container py-5 d-flex justify-content-center align-items-center flex-grow-1">
-        <div className="card p-4 w-100 saas-max-w-sm">
-          <h1 className="h4 fw-bold mb-3">Two-factor verification</h1>
+        <div className="card p-2 w-100 saas-max-w-sm">
+          <h1 className="fw-bold mb-3">Two-factor verification</h1>
           <form
-            className="d-flex flex-column gap-3"
+            className="d-flex flex-column gap-1"
             onSubmit={(e) => {
               e.preventDefault();
               props.onNavigate('/app');
@@ -299,10 +299,10 @@ export function OnboardingPage(props: Pick<NavProps, 'onNavigate' | 'dark' | 'on
     <div className="min-vh-100 d-flex flex-column bg-body">
       <PublicHeader {...props} />
       <main className="container py-5 d-flex justify-content-center align-items-center flex-grow-1">
-        <div className="card p-4 w-100 saas-max-w-sm">
-          <h1 className="h4 fw-bold mb-3">Workspace Setup</h1>
+        <div className="card p-2 w-100 saas-max-w-sm">
+          <h1 className="fw-bold mb-3">Workspace Setup</h1>
           <form
-            className="d-flex flex-column gap-3"
+            className="d-flex flex-column gap-1"
             onSubmit={(e) => {
               e.preventDefault();
               props.onNavigate('/app');

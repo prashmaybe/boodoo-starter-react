@@ -95,7 +95,7 @@ export function AppShell({ currentPath, onNavigate, dark, onToggleTheme, childre
   return (
     <div className="d-flex min-vh-100 bg-body">
       <aside className={`sidebar border-end px-0.5 py-1 d-none d-lg-flex flex-column ${collapsed ? 'sidebar--collapsed' : ''}`}>
-        <div className="d-flex align-items-center justify-content-between mb-4">
+        <div className="d-flex align-items-center justify-content-between mb-2 px-0.5">
           <a
             href="/"
             className="fw-bold fs-5 text-decoration-none sidebar__brand-text"
@@ -116,7 +116,7 @@ export function AppShell({ currentPath, onNavigate, dark, onToggleTheme, childre
               <a
                 key={item.path}
                 href={item.path}
-                className={`nav-link rounded px-3 py-2 d-flex align-items-center gap-2 ${isActive ? 'active fw-semibold' : ''}`}
+                className={`nav-link rounded px-3 py-2 d-flex align-items-center gap-1 ${isActive ? 'active fw-semibold' : ''}`}
                 title={item.label}
                 onClick={(e) => {
                   e.preventDefault();
@@ -130,7 +130,7 @@ export function AppShell({ currentPath, onNavigate, dark, onToggleTheme, childre
           })}
           <a
             href="/login"
-            className="nav-link rounded px-3 py-2 mt-auto d-flex align-items-center gap-2"
+            className="nav-link rounded px-3 py-2 mt-auto d-flex align-items-center gap-1"
             title="Sign Out"
             onClick={(e) => {
               e.preventDefault();
@@ -145,7 +145,7 @@ export function AppShell({ currentPath, onNavigate, dark, onToggleTheme, childre
 
       <div className="flex-grow-1 d-flex flex-column min-w-0">
         <header className="navbar border-bottom px-2 py-0.5 d-flex align-items-center justify-content-between">
-          <div className="d-flex align-items-center gap-2">
+          <div className="d-flex align-items-center gap-1">
             <button
               type="button"
               className="btn btn-outline-secondary btn-sm d-none d-lg-inline-flex align-items-center gap-1"
@@ -176,7 +176,7 @@ export function AppShell({ currentPath, onNavigate, dark, onToggleTheme, childre
             <span className="text-body-secondary small">Workspace: Acme Corp</span>
           </div>
 
-          <div className="d-flex align-items-center gap-2">
+          <div className="d-flex align-items-center gap-1">
             <button
               type="button"
               className="btn btn-outline-secondary btn-sm d-inline-flex align-items-center gap-1"
@@ -216,13 +216,13 @@ export function AppShell({ currentPath, onNavigate, dark, onToggleTheme, childre
                   <ul className="notification-center__list">
                     <li className={`notification-center__item ${unreadCount > 0 ? 'notification-center__item--unread' : ''}`}>
                       <div>
-                        <p className="mb-1 small">API usage reached 85% of monthly quota</p>
+                        <p className="small">API usage reached 85% of monthly quota</p>
                         <span className="text-body-secondary saas-meta">1h ago</span>
                       </div>
                     </li>
                     <li className={`notification-center__item ${unreadCount > 0 ? 'notification-center__item--unread' : ''}`}>
                       <div>
-                        <p className="mb-1 small">New team member Maya Lin joined Acme Corp</p>
+                        <p className="small">New team member Maya Lin joined Acme Corp</p>
                         <span className="text-body-secondary saas-meta">3h ago</span>
                       </div>
                     </li>
@@ -268,7 +268,7 @@ export function AppShell({ currentPath, onNavigate, dark, onToggleTheme, childre
         )}
 
         <main className="p-2 flex-grow-1 w-100">
-          <div className="container-fluid d-flex flex-column gap-4">{children}</div>
+          <div className="container-fluid d-flex flex-column gap-1">{children}</div>
         </main>
       </div>
     </div>
