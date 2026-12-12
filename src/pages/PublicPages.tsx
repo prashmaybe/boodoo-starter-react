@@ -110,7 +110,7 @@ export function PricingPage(props: Pick<NavProps, 'onNavigate' | 'dark' | 'onTog
           <div className="col-md-4">
             <div className="card p-2 h-100">
               <h2 className="fw-bold">Starter</h2>
-              <p className="fw-bold my-2">$0<span className="fs-6 fw-normal text-body-secondary">/mo</span></p>
+              <p className="fw-bold my-2">$0<span className="fw-normal text-body-secondary">/mo</span></p>
               <p className="text-body-secondary small">For side projects and prototypes.</p>
               <a href="/signup" className="btn btn-outline-primary mt-auto" title="Start Free" onClick={(e) => { e.preventDefault(); props.onNavigate('/signup'); }}>
                 <span>Start Free</span>
@@ -120,7 +120,7 @@ export function PricingPage(props: Pick<NavProps, 'onNavigate' | 'dark' | 'onTog
           <div className="col-md-4">
             <div className="card p-2 h-100 border-primary">
               <h2 className="fw-bold">Pro</h2>
-              <p className="fw-bold my-2">$49<span className="fs-6 fw-normal text-body-secondary">/mo</span></p>
+              <p className="fw-bold my-2">$49<span className="fw-normal text-body-secondary">/mo</span></p>
               <p className="text-body-secondary small">For growing teams and production apps.</p>
               <a href="/signup" className="btn btn-primary mt-auto" title="Choose Pro" onClick={(e) => { e.preventDefault(); props.onNavigate('/signup'); }}>
                 <span>Choose Pro</span>
