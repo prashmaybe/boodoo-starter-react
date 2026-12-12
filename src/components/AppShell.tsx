@@ -98,7 +98,7 @@ export function AppShell({ currentPath, onNavigate, dark, onToggleTheme, childre
         <div className="d-flex align-items-center justify-content-between mb-2 px-0.5">
           <a
             href="/"
-            className="fw-bold fs-5 text-decoration-none sidebar__brand-text"
+            className="fw-bold text-decoration-none sidebar__brand-text"
             title="BooDoo SaaS Home"
             onClick={(e) => {
               e.preventDefault();

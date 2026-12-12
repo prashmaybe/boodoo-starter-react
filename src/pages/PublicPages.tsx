@@ -5,7 +5,7 @@ function PublicHeader({ onNavigate, dark, onToggleTheme }: Pick<NavProps, 'onNav
     <header className="navbar border-bottom px-4 py-3 d-flex align-items-center justify-content-between">
       <a
         href="/"
-        className="fw-bold fs-5 text-decoration-none"
+        className="fw-bold text-decoration-none"
         title="BooDoo SaaS Home"
         onClick={(e) => {
           e.preventDefault();
@@ -282,7 +282,7 @@ export function VerifyOtpPage(props: Pick<NavProps, 'onNavigate' | 'dark' | 'onT
           >
             <div>
               <label htmlFor="otp-code" className="form-label">6-Digit Code</label>
-              <input id="otp-code" name="otp" type="text" maxLength={6} className="form-control text-center fs-4" required />
+              <input id="otp-code" name="otp" type="text" maxLength={6} className="form-control text-center" required />
             </div>
             <button type="submit" className="btn btn-primary w-100" title="Verify">
               <span>Verify</span>
