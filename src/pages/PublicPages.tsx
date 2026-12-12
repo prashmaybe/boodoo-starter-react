@@ -147,7 +147,7 @@ export function ChangelogPage(props: Pick<NavProps, 'onNavigate' | 'dark' | 'onT
   return (
     <div className="min-vh-100 d-flex flex-column bg-body">
       <PublicHeader {...props} />
-      <main className="container py-5 saas-max-w-lg flex-grow-1">
+      <main className="container py-5 flex-grow-1">
         <h1 className="display-6 fw-bold mb-4">Changelog</h1>
         <div className="card p-2 mb-2">
           <div className="d-flex gap-1 mb-1">
